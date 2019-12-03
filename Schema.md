@@ -1,3 +1,5 @@
+# Database Schema
+
 ## `users`
 
 | column_name       | data_type | details                   |
@@ -8,3 +10,17 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
+## `media`
+
+| column_name       | data_type | details               |
+|-------------------|-----------|-----------------------|
+| `id`              | integer   | not null, primary key |
+| `title`           | string    | not null, indexed     |
+| `description`     | text      | not null              |
+| `type`            | string    | not null              |
+| `duration`        | integer   | not null              |
+| `maturity_rating` | string    | not null              |
+| `year`            | integer   | not null              |
+| `created_at`      | datetime  | not null              |
+| `updated_at`      | datetime  | not null              |
