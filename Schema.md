@@ -44,7 +44,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-# `lists`
+## `lists`
 
 | column_name   | data_type | details                        |
 |---------------|-----------|--------------------------------|
@@ -52,3 +52,13 @@
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
+## `media_lists`
+
+| column_name 	| data_type 	| details                        	|
+|--------------	|-----------	|--------------------------------	|
+| `id`          | integer   	| not null, primary key          	|
+| `list_id`     | integer   	| not null, indexed, foreign key 	|
+| `media_id`    | integer   	| not null, indexed, foreign key 	|
+| `created_at`  | datetime  	| not null                       	|
+| `updated_at`  | datetime  	| not null                       	|
