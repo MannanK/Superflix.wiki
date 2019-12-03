@@ -33,3 +33,13 @@
 | `name`        | string    | not null, indexed     |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
+
+## `media_genres`
+
+| column_name   | data_type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `media_id`    | integer   | not null, indexed, foreign key |
+| `genre_id`    | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
