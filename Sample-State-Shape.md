@@ -1,6 +1,6 @@
 # Sample State Shape
 
-```json
+```js
 {
   entities: {
     users: {
