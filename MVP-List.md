@@ -28,3 +28,13 @@ Superflix is a full-stack web app clone of Netflix, but catered specifically to 
 * Users can make lists, update them, and delete them
 
 ### 7. Production README (12/19/2019, 0.5 days)
+
+## Bonuses
+
+### 8. Profiles
+* Users can have multiple profiles per account
+* Each profile can have its own lists and favorites
+
+### 9. Comments/Ratings
+
+* Users can leave comments and ratings for media
