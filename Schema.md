@@ -53,7 +53,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-## `media_lists`
+## `lists_media`
 
 | column_name 	| data_type 	| details                        	|
 |--------------	|-----------	|--------------------------------	|
