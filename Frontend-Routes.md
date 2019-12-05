@@ -18,5 +18,19 @@ The following routes will be defined in App and will render the following compon
 + `/browse`
   + `MainMedia`
   + `MediaIndex`
-    + `MediaIndexRow`
-      + `MediaIndexRowItem`
+    + `MediaRow`
+      + `MediaRowItem`
++ `/browse/genre/:genreId`
+  + `GenreIndex`
+    + `MediaRow`
+      + `MediaRowItem`
++ `/browse/my-list`
+  + `MyList`
+    + `MediaRow`
+      + `MediaRowItem`
++ `/search?q={search_terms}`
+  + `SearchIndex`
+    + `MediaRow`
+      + `MediaRowItem`
++ `/watch/:mediaId`
+  + `MediaPlayer`
