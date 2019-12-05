@@ -1,4 +1,4 @@
-# Frpntend Routes
+# Frontend Routes
 
 The components are organized as follows:
 + `Root`
