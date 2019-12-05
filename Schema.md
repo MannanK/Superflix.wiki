@@ -62,3 +62,16 @@
 | `media_id`    | integer   	| not null, indexed, foreign key 	|
 | `created_at`  | datetime  	| not null                       	|
 | `updated_at`  | datetime  	| not null                       	|
+
+## Bonuses
+
+## `profiles`
+
+| column_name 	| data_type 	| details                        	|
+|--------------	|-----------	|--------------------------------	|
+| `id`          | integer   	| not null, primary key          	|
+| `user_id`     | integer   	| not null, indexed, foreign key 	|
+| `created_at`  | datetime  	| not null                       	|
+| `updated_at`  | datetime  	| not null                       	|
+
+* User would have an association `profiles` that would reference the different profiles they have
