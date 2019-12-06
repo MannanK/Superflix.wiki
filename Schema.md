@@ -18,7 +18,7 @@
 | `id`              | integer   | not null, primary key |
 | `title`           | string    | not null, indexed     |
 | `description`     | text      | not null              |
-| `type`            | string    | not null              |
+| `media_type`            | string    | not null              |
 | `duration`        | integer   | not null              |
 | `maturity_rating` | string    | not null              |
 | `year`            | integer   | not null              |
