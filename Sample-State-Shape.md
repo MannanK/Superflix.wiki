@@ -55,15 +55,18 @@
     genres: {
       1: {
         id: 1,
-        name: "action"
+        name: "action",
+        mediaIds: [1,2,3]
       },
       2: {
         id: 2,
-        name: "adventure"
+        name: "adventure",
+        mediaIds: [1,2]
       },
       3: {
         id: 3,
-        name: "comedy"
+        name: "comedy",
+        mediaIds: [3]
       },
       4: {
         id: 4,
@@ -71,7 +74,8 @@
       },
       5: {
         id: 5,
-        name: "sci-fi"
+        name: "sci-fi",
+        mediaIds: [1,2,3]
       },
       6: {
         id: 6,
