@@ -71,6 +71,7 @@
       4: {
         id: 4,
         name: "thriller"
+        mediaIds: []
       },
       5: {
         id: 5,
@@ -79,15 +80,18 @@
       },
       6: {
         id: 6,
-        name: "animated"
+        name: "animated",
+        mediaIds: []
       },
       7: {
         id: 7,
-        name: "western"
+        name: "western",
+        mediaIds: []
       },
       8: {
         id: 8,
-        name: "romance"
+        name: "romance",
+        mediaIds: []
       }
     },
     lists: {
