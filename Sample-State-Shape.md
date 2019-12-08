@@ -7,17 +7,17 @@
       1: {
         id: 1,
         email: "user1@email.com",
-        listIds: [1]
+        listId: 1
       },
       2: {
         id: 2,
         email: "user2@email.com",
-        listIds: [2]
+        listId: 2
       },
       3: {
         id: 3,
         email: "user3@email.com",
-        listIds: [3]
+        listId: 3
       }
     },
     media: {
