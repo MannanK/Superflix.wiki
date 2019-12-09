@@ -7,17 +7,7 @@
       1: {
         id: 1,
         email: "user1@email.com",
-        listId: 1
-      },
-      2: {
-        id: 2,
-        email: "user2@email.com",
-        listId: 2
-      },
-      3: {
-        id: 3,
-        email: "user3@email.com",
-        listId: 3
+        mediaIds: [1,2]
       }
     },
     media: {
@@ -92,23 +82,6 @@
         id: 8,
         name: "romance",
         mediaIds: []
-      }
-    },
-    lists: {
-      1: {
-        id: 1,
-        userId: 1,
-        mediaIds: [1,2]
-      },
-      2: {
-        id: 2,
-        userId: 2,
-        mediaIds: [3]
-      },
-      3: {
-        id: 3,
-        userId: 3,
-        mediaIds: [1,3,2]
       }
     }
   },
