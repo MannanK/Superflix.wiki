@@ -44,21 +44,12 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-## `lists`
-
-| column_name   | data_type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `user_id`     | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-
-## `lists_media`
+## `users_media`
 
 | column_name 	| data_type 	| details                        	|
 |--------------	|-----------	|--------------------------------	|
 | `id`          | integer   	| not null, primary key          	|
-| `list_id`     | integer   	| not null, indexed, foreign key 	|
+| `user_id`     | integer   	| not null, indexed, foreign key 	|
 | `media_id`    | integer   	| not null, indexed, foreign key 	|
 | `created_at`  | datetime  	| not null                       	|
 | `updated_at`  | datetime  	| not null                       	|
