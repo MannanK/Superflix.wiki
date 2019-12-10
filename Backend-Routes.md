@@ -17,7 +17,7 @@
 * `DELETE /api/session` : logout
 
 ### `lists_media`
-* `GET /api/users/:user_id/media` : get all the media items for the current user
+* `GET /api/users/list_media` : get all the media items for the current user
 * `POST /api/users/list_media` : add media with the given id (in the body) to the current user's list
 * `DELETE /api/users/list_media` : delete media with the given id (in the body) from the current user's list
 
