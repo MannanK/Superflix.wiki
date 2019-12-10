@@ -18,8 +18,8 @@
 
 ### `lists_media`
 * `GET /api/users/:user_id/media` : get all the media items for the current user
-* `POST /api/users/:user_id/media/:media_id` : add media with the given id to the current user's list
-* `DELETE /api/users/:user_id/media/:media_id` : delete media with the given id from the current user's list
+* `POST /api/users/list_media` : add media with the given id (in the body) to the current user's list
+* `DELETE /api/users/list_media` : delete media with the given id (in the body) from the current user's list
 
 ### `genres`
 * `GET /api/genres` : gets all the genres
