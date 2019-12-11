@@ -8,18 +8,18 @@
 ### `users`
 * `POST /api/users` : sign up
 
-### `media`
-* `GET /api/media` : get all media
-* `GET /api/media/:id` : get some media with the given id
+### `videos`
+* `GET /api/videos` : get all media
+* `GET /api/videos/:id` : get some media with the given id
 
 ### `session`
 * `POST /api/session` : login
 * `DELETE /api/session` : logout
 
-### `lists_media`
-* `GET /api/users/list_media` : get all the media items for the current user
-* `POST /api/users/list_media` : add media with the given id (in the body) to the current user's list
-* `DELETE /api/users/list_media` : delete media with the given id (in the body) from the current user's list
+### `list_videos`
+* `GET /api/users/list_videos` : get all the media items for the current user
+* `POST /api/users/list_videos` : add media with the given id (in the body) to the current user's list
+* `DELETE /api/users/list_videos` : delete media with the given id (in the body) from the current user's list
 
 ### `genres`
 * `GET /api/genres` : gets all the genres
