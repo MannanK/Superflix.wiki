@@ -11,14 +11,14 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-## `media`
+## `videos`
 
 | column_name       | data_type | details               |
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
 | `title`           | string    | not null, indexed     |
 | `description`     | text      | not null              |
-| `media_type`      | string    | not null, indexed     |
+| `video_type`      | string    | not null, indexed     |
 | `duration`        | integer   | not null              |
 | `maturity_rating` | string    | not null              |
 | `year`            | integer   | not null              |
@@ -34,23 +34,23 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-## `media_genres`
+## `video_genres`
 
 | column_name   | data_type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `media_id`    | integer   | not null, indexed, foreign key |
+| `video_id`    | integer   | not null, indexed, foreign key |
 | `genre_id`    | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-## `lists_media`
+## `lists_video`
 
 | column_name 	| data_type 	| details                        	|
 |--------------	|-----------	|--------------------------------	|
 | `id`          | integer   	| not null, primary key          	|
 | `user_id`     | integer   	| not null, indexed, foreign key 	|
-| `media_id`    | integer   	| not null, indexed, foreign key 	|
+| `video_id`    | integer   	| not null, indexed, foreign key 	|
 | `created_at`  | datetime  	| not null                       	|
 | `updated_at`  | datetime  	| not null                       	|
 
