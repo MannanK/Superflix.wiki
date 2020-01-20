@@ -44,7 +44,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-## `lists_video`
+## `list_videos`
 
 | column_name 	| data_type 	| details                        	|
 |--------------	|-----------	|--------------------------------	|
